@@ -1,0 +1,1 @@
+{"description":"One-line excuse an AI agent gives for green tests while the product does nothing, entered in make.fun's 'Green Tests, Nothing Works: The Excuse Contest' bounty.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"green-tests-excuse","private":true,"type":"module","version":"1.0.0"}
